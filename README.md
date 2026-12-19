@@ -50,49 +50,49 @@ The global NoSQL database market is estimated at **$17.7 billion to $19.39 billi
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Redis](https://github.com/redis/redis)** [![GitHub stars](https://img.shields.io/github/stars/redis/redis?style=social&color=white)](https://github.com/redis/redis/stargazers)  
+- **[Redis](https://github.com/redis/redis)** [![GitHub_Stars](https://img.shields.io/github/stars/redis/redis?style=social&color=white)](https://github.com/redis/redis/stargazers)  
   **In-memory key-value store**—exceptional throughput (**18,450 ops/s**) with ultra-low latencies (**95 µs**) for small datasets. **Critical limitation**: **34% degradation at scale**; under **strong consistency**, Redis handles **96% fewer operations** (1,627 → 58 req/s). **Licensing**: RSALv2/SSPL. **Best for**: caching, session stores, and real-time leaderboards—**not recommended for strict consistency**.
 
-- **[Qdrant](https://github.com/qdrant/qdrant)** [![GitHub stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
+- **[Qdrant](https://github.com/qdrant/qdrant)** [![GitHub_Stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
   **High-performance vector database** (Apache 2.0) written in Rust for storing, searching, and managing high-dimensional embeddings with payload filtering. **Best for**: AI/ML similarity search, RAG pipelines, and recommendation engines.
 
-- **[SurrealDB](https://github.com/surrealdb/surrealdb)** [![GitHub stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
+- **[SurrealDB](https://github.com/surrealdb/surrealdb)** [![GitHub_Stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
   **Multi-model database** (BSL 1.1) combining document, graph, relational, and real-time querying with SurrealQL. **Best for**: modern web/serverless apps needing a unified backend without stitching multiple databases together.
 
-- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   **Distributed SQL database** (BSL) with PostgreSQL wire compatibility, automatic sharding, and Raft-based replication. **Best for**: teams needing PostgreSQL compatibility with horizontal scale and multi-region resilience.
 
-- **[MongoDB Community Server](https://github.com/mongodb/mongo)** [![GitHub stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
+- **[MongoDB Community Server](https://github.com/mongodb/mongo)** [![GitHub_Stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
   **Document database benchmark**—easy to get started, broad ecosystem, flexible JSON-like documents. **Performance**: balanced throughput (**8,740–11,200 ops/s**) with consistent latencies (**320–441 µs**). **Licensing**: **SSPL** (source-available, **not OSI-approved**). **Best for**: document-oriented workloads accepting SSPL licensing.
 
-- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub_Stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
   **BSD-licensed fork of Redis**, backed by the Linux Foundation after Redis's license change to RSALv2/SSPL. **Best for**: teams wanting Redis-compatible in-memory performance without licensing restrictions.
 
-- **[PostgreSQL](https://github.com/postgres/postgres)** [![GitHub stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
+- **[PostgreSQL](https://github.com/postgres/postgres)** [![GitHub_Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
   **The most versatile general-purpose open-source database** (PostgreSQL License)—ACID-compliant, highly extensible, with **pgvector** for vector search, **PostGIS** for geospatial, and **TimescaleDB** for time-series. **Best for**: teams wanting a proven, extensible engine with JSON, geospatial, and vector capabilities.
 
-- **[Neo4j](https://github.com/neo4j/neo4j)** [![GitHub stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
+- **[Neo4j](https://github.com/neo4j/neo4j)** [![GitHub_Stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
   **Leading native graph database** (GPL v3 Community Edition) using the Cypher query language for connected data. **Best for**: fraud detection, knowledge graphs, social networks, and recommendation engines.
 
-- **[ScyllaDB](https://github.com/scylladb/scylladb)** [![GitHub stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
+- **[ScyllaDB](https://github.com/scylladb/scylladb)** [![GitHub_Stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
   **C++ rewrite of Apache Cassandra** (AGPL v3) engineered for ultra-low latency and high throughput without JVM garbage collection pauses. **Best for**: write-heavy, latency-sensitive distributed workloads.
 
-- **[ArangoDB](https://github.com/arangodb/arangodb)** [![GitHub stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
+- **[ArangoDB](https://github.com/arangodb/arangodb)** [![GitHub_Stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
   **Native multi-model database** (Apache 2.0)—document, graph, key-value, and search in one engine accessible with **AQL**. **Best for**: applications combining document storage with graph relationships.
 
-- **[SQLite](https://github.com/sqlite/sqlite)** [![GitHub stars](https://img.shields.io/github/stars/sqlite/sqlite?style=social&color=white)](https://github.com/sqlite/sqlite/stargazers)  
+- **[SQLite](https://github.com/sqlite/sqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/sqlite/sqlite?style=social&color=white)](https://github.com/sqlite/sqlite/stargazers)  
   **Embedded, serverless database** (Public Domain)—the most widely deployed engine in the world. **Best for**: desktop and mobile applications, edge, prototypes, and tests.
 
-- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   **Apache 2.0 distributed SQL** with PostgreSQL compatibility. **Best for**: teams wanting open-source distributed SQL without CockroachDB's BSL licensing.
 
-- **[Apache Cassandra](https://github.com/apache/cassandra)** [![GitHub stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers)  
+- **[Apache Cassandra](https://github.com/apache/cassandra)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers)  
   **Wide-column store** (Apache 2.0) based on BigTable and DynamoDB ideas, optimized for **write-heavy workloads** and massive distributed data (**improves 21%** with larger datasets). **Best for**: very large distributed data volumes and heavy write loads.
 
-- **[MariaDB](https://github.com/MariaDB/server)** [![GitHub stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
+- **[MariaDB](https://github.com/MariaDB/server)** [![GitHub_Stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
   **Community fork of MySQL** (GPL v2) maintaining compatibility while adding independent governance and additional storage engines. **Best for**: teams wanting MySQL compatibility with community-driven development.
 
-- **[Apache CouchDB](https://github.com/apache/couchdb)** [![GitHub stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
+- **[Apache CouchDB](https://github.com/apache/couchdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
   **Document-oriented NoSQL database** (Apache 2.0) with an HTTP/JSON API, MapReduce views, and built-in multi-master replication. **Best for**: offline-first applications, edge sync, and distributed document storage.
 
 ## 🤝 How to Contribute
